@@ -1,0 +1,28 @@
+Candidate Name: Sandeep Sharma
+
+Education:
+B.Tech in Data Science from IIT Mandi (Graduated in 2025)
+
+Technical Skills:
+Python, SQL, C++, HTML, CSS, JavaScript, Machine Learning, Deep Learning, AI Engineering, FastAPI, LangChain
+
+Projects & Focus Areas:
+Advanced RAG Pipelines, Agentic AI, Object-Oriented Programming (OOP) in C++, Generative AI Applications
+
+Current Learning:
+FastAPI, LangChain, LangGraph, LLMOps
+
+Areas of Interest:
+Artificial Intelligence, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, Backend Development
+
+Tools and Frameworks:
+Scikit-learn, Pandas, NumPy, Matplotlib, FastAPI, LangChain, Hugging Face
+
+Target Role:
+Data Science and AI Internship
+
+Career Goal:
+To build scalable AI applications and work as an AI Engineer or Machine Learning Engineer.
+
+Strengths:
+Problem Solving, Analytical Thinking, Continuous Learning, Team Collaboration
